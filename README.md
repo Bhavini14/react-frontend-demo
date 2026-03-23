@@ -71,3 +71,14 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 
 
+
+----------------------------Series:
+https://www.youtube.com/watch?v=9hb_0TZ_MVI&list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3&index=2
+
+For Creating New Project:
+
+npx create-react-app [appName]
+npm start
+
+
+
